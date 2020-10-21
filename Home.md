@@ -8,8 +8,8 @@ This is work-in-progress. We will update this page with numerical examples.
 ## Numerical examples
 ### Flow in a lid-driven cavity in 3D
 
-[[./wiki/LDC3D-Hex-1p5M-mesh1.png]]
-[[./wiki/LDC3D-Hex-1p5M-640cores-procId.png]]
-[[./wiki/LDC3D-Hex-1p5M-Re1000-velmagn.png]]
-[[./wiki/LDC3D-Hex-1p5M-Re1000-pres.png]]
-[[./wiki/LDC3D-meshM4-speedup-2.png]]
+[[https://github.com/chennachaos/cfdsfemmpi/blob/parallel/wiki/LDC3D-Hex-1p5M-mesh1.png]]
+[[https://github.com/chennachaos/cfdsfemmpi/blob/parallel/wiki/LDC3D-Hex-1p5M-640cores-procId.png]]
+[[https://github.com/chennachaos/cfdsfemmpi/blob/parallel/wiki/LDC3D-Hex-1p5M-Re1000-velmagn.png]]
+[[https://github.com/chennachaos/cfdsfemmpi/blob/parallel/wiki/LDC3D-Hex-1p5M-Re1000-pres.png]]
+[[https://github.com/chennachaos/cfdsfemmpi/blob/parallel/wiki/LDC3D-meshM4-speedup-2.png]]
